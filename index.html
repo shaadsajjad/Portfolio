@@ -3,28 +3,75 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Mohammad Shaad Sajjad · Flutter Developer</title>
-  <meta name="description" content="Mohammad Shaad Sajjad is a Flutter developer in Dhaka, Bangladesh, building production mobile apps: Shiftick, Epifin Coffee POS, Appuly and Ansal." />
+  <title>Mohammad Shaad Sajjad — Flutter Developer in Dhaka, Bangladesh</title>
+  <meta name="description" content="Flutter developer in Dhaka, Bangladesh building production Android &amp; iOS apps with Dart, BLoC and clean architecture. Work: Shiftick, Epifin POS, Appuly, Ansal." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="author" content="Mohammad Shaad Sajjad" />
   <meta name="theme-color" content="#07080a" />
 
-  <!-- Open Graph / social preview.
-       TODO after deploying: replace https://your-domain.com with your real URL
-       (social sites need an absolute URL for og:image). -->
-  <link rel="canonical" href="https://your-domain.com/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Mohammad Shaad Sajjad · Flutter Developer" />
-  <meta property="og:description" content="Flutter developer in Dhaka building production apps with BLoC/Cubit, clean architecture and PocketBase." />
-  <meta property="og:url" content="https://your-domain.com/" />
-  <meta property="og:image" content="https://your-domain.com/og-image.png" />
+  <!-- Open Graph / social preview -->
+  <link rel="canonical" href="https://shaadsajjad.vercel.app/" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="Shaad Sajjad" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="profile:first_name" content="Mohammad Shaad" />
+  <meta property="profile:last_name" content="Sajjad" />
+  <meta property="og:title" content="Mohammad Shaad Sajjad — Flutter Developer in Dhaka, Bangladesh" />
+  <meta property="og:description" content="Flutter developer building production Android &amp; iOS apps: Shiftick, Epifin Coffee POS, Appuly and Ansal." />
+  <meta property="og:url" content="https://shaadsajjad.vercel.app/" />
+  <meta property="og:image" content="https://shaadsajjad.vercel.app/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Mohammad Shaad Sajjad, Flutter Developer" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Mohammad Shaad Sajjad · Flutter Developer" />
-  <meta name="twitter:description" content="Flutter developer in Dhaka building production apps with BLoC/Cubit, clean architecture and PocketBase." />
-  <meta name="twitter:image" content="https://your-domain.com/og-image.png" />
+  <meta name="twitter:title" content="Mohammad Shaad Sajjad — Flutter Developer" />
+  <meta name="twitter:description" content="Flutter developer in Dhaka building production Android &amp; iOS apps with Dart, BLoC and clean architecture." />
+  <meta name="twitter:image" content="https://shaadsajjad.vercel.app/og-image.png" />
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+  <!-- Structured data: tells Google who this page is about -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://shaadsajjad.vercel.app/#website",
+        "url": "https://shaadsajjad.vercel.app/",
+        "name": "Shaad Sajjad — Flutter Developer",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://shaadsajjad.vercel.app/#profile",
+        "url": "https://shaadsajjad.vercel.app/",
+        "name": "Mohammad Shaad Sajjad — Flutter Developer in Dhaka, Bangladesh",
+        "isPartOf": { "@id": "https://shaadsajjad.vercel.app/#website" },
+        "mainEntity": { "@id": "https://shaadsajjad.vercel.app/#person" },
+        "dateModified": "2026-11-04"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://shaadsajjad.vercel.app/#person",
+        "name": "Mohammad Shaad Sajjad",
+        "alternateName": "Shaad Sajjad",
+        "jobTitle": "Flutter Developer",
+        "description": "Flutter developer in Dhaka, Bangladesh building production Android and iOS apps with Dart, BLoC/Cubit and clean architecture.",
+        "url": "https://shaadsajjad.vercel.app/",
+        "image": "https://shaadsajjad.vercel.app/og-image.png",
+        "email": "mailto:sajjadshaad4@gmail.com",
+        "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
+        "worksFor": { "@type": "Organization", "name": "InvalidCo" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "International Islamic University Chittagong" },
+        "knowsAbout": ["Flutter", "Dart", "Mobile app development", "Android", "iOS", "BLoC", "Cubit", "Clean architecture", "go_router", "EasyLocalization", "PocketBase", "Firebase", "REST APIs", "MySQL", "Mixpanel", "Point of sale software"],
+        "sameAs": ["https://github.com/shaadsajjad", "https://www.linkedin.com/in/mohammad-shaad-sajjad/"]
+      }
+    ]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -34,12 +81,22 @@
   <script>
     document.documentElement.classList.add('js');
     try {
+      // Preloader only on the first visit of a session, never with reduced motion
+      if (!sessionStorage.getItem('seen') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('has-preloader');
+        sessionStorage.setItem('seen', '1');
+      }
+    } catch (e) {}
+    try {
       var t = localStorage.getItem('theme');
       if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
     } catch (e) {}
   </script>
 
   <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -56,6 +113,15 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="noise" aria-hidden="true"></div>
   <div class="spotlight" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__top"><span>Shaad Sajjad · Portfolio</span><span class="preloader__count"><span id="pl-count">0</span>%</span></div>
+    <div class="preloader__name"><span data-pl>Flutter</span> <em class="serif" data-pl>Developer</em></div>
+    <div class="preloader__bar"><span id="pl-bar"></span></div>
+  </div>
 
   <!-- ============ NAVBAR ============ -->
   <header class="nav" id="nav">
@@ -69,6 +135,7 @@
         <nav aria-label="Primary">
           <ul class="nav__links" id="nav-links">
             <li><a href="#about" class="nav__link">About</a></li>
+            <li><a href="#services" class="nav__link">Services</a></li>
             <li><a href="#projects" class="nav__link">Work</a></li>
             <li><a href="#skills" class="nav__link">Skills</a></li>
             <li><a href="#journey" class="nav__link">Journey</a></li>
@@ -98,27 +165,28 @@
         <div class="blob blob--1"></div>
         <div class="blob blob--2"></div>
         <div class="hero__grid"></div>
+        <canvas class="hero__canvas" id="hero-canvas"></canvas>
       </div>
 
       <div class="container hero__inner">
         <div class="hero__copy">
-          <p class="pill hero__pill">
+          <p class="pill hero__pill" data-hero>
             <span class="status-dot" aria-hidden="true"></span>
-            Flutter developer · Dhaka, Bangladesh
+            Based in Dhaka, Bangladesh
           </p>
 
           <h1 class="hero__title" id="hero-title">
-            <span class="line"><span class="line__inner">Hi, I'm Shaad.</span></span>
-            <span class="line"><span class="line__inner">I craft Flutter apps</span></span>
-            <span class="line"><span class="line__inner">that <em class="serif grad-text">actually ship.</em></span></span>
+            <span class="hero__hello" data-hero>Hi, I'm Mohammad Shaad Sajjad —</span>
+            <span class="hero__big" data-hero data-chars>Flutter</span>
+            <span class="hero__big hero__big--serif" data-hero><em class="serif grad-text grad-anim" id="hero-dev">Developer</em></span>
           </h1>
 
-          <p class="hero__typed" aria-label="I've built attendance trackers, point-of-sale systems, screenshot mockup tools and photo-filter apps.">
+          <p class="hero__typed" data-hero aria-label="I've built attendance trackers, point-of-sale systems, screenshot mockup tools and photo-filter apps.">
             <span class="hero__typed-prompt" aria-hidden="true">&gt;</span>
             <span aria-hidden="true">I've built&nbsp;</span><span class="typed" id="typed" aria-hidden="true">attendance trackers</span><span class="caret" aria-hidden="true"></span>
           </p>
 
-          <div class="hero__cta">
+          <div class="hero__cta" data-hero>
             <a href="#projects" class="btn btn--primary btn--lg">
               View my work
               <svg width="18" height="18" aria-hidden="true"><use href="#i-down"/></svg>
@@ -126,7 +194,7 @@
             <a href="#contact" class="btn btn--ghost btn--lg">Get in touch</a>
           </div>
 
-          <ul class="hero__proof" aria-label="Highlights">
+          <ul class="hero__proof" aria-label="Highlights" data-hero>
             <li><strong>4</strong> production apps</li>
             <li><strong>900+</strong> problems solved</li>
             <li><strong>Google Play</strong> &amp; <strong>App Store</strong></li>
@@ -134,7 +202,7 @@
         </div>
 
         <!-- Decorative composition of store screenshots (images live in assets/) -->
-        <div class="hero__visual" aria-hidden="true">
+        <div class="hero__visual" aria-hidden="true" data-hero>
           <div class="stack" id="hero-stack">
             <img class="hero-shot hero-shot--left" src="assets/appuly-1.webp" alt="" width="600" height="1066" />
             <img class="hero-shot hero-shot--right" src="assets/ansal-1.webp" alt="" width="600" height="1304" />
@@ -157,8 +225,8 @@
     <section class="section" id="about" aria-labelledby="about-title">
       <div class="container">
         <div class="bento">
-          <article class="card bento__intro reveal">
-            <h2 class="section-title" id="about-title">From competitive programming to apps people <em class="serif grad-text">use every day.</em></h2>
+          <article data-tilt-card class="card bento__intro reveal">
+            <h2 class="section-title" data-split id="about-title">From competitive programming to apps people <em class="serif grad-text">use every day.</em></h2>
             <p>
               I'm a Flutter developer with about a year of professional experience at
               <strong>InvalidCo</strong>. I'm the sole developer of <strong>Shiftick</strong>, and part of the team on
@@ -170,35 +238,35 @@
             </p>
           </article>
 
-          <div class="card bento__stat reveal">
+          <div data-tilt-card class="card bento__stat reveal">
             <span class="bento__num" data-count="4">4</span>
             <span class="bento__label">production Flutter apps</span>
           </div>
 
-          <div class="card bento__stat reveal">
+          <div data-tilt-card class="card bento__stat reveal">
             <span class="bento__num" data-count="900" data-suffix="+">900+</span>
             <span class="bento__label">problems solved</span>
           </div>
 
-          <div class="card bento__work reveal">
+          <div data-tilt-card class="card bento__work reveal">
             <span class="bento__kicker">Currently</span>
             <p class="bento__big">Jr. Software Engineer <span class="muted">at</span> InvalidCo</p>
             <span class="bento__sub">Flutter · since Oct 2025</span>
           </div>
 
-          <a class="card bento__solo reveal" href="#shiftick">
+          <a data-tilt-card class="card bento__solo reveal" href="#shiftick">
             <span class="bento__kicker">Built solo</span>
             <p class="bento__big">Shiftick, from architecture to Google Play release</p>
             <span class="bento__arrow" aria-hidden="true"><svg width="20" height="20"><use href="#i-arrow"/></svg></span>
           </a>
 
-          <div class="card bento__loc reveal">
+          <div data-tilt-card class="card bento__loc reveal">
             <span class="bento__kicker">Based in</span>
             <p class="bento__big">Dhaka, BD</p>
             <span class="bento__sub"><span id="local-time">--:--</span> local time</span>
           </div>
 
-          <div class="card bento__cp reveal">
+          <div data-tilt-card class="card bento__cp reveal">
             <span class="bento__kicker">Codeforces</span>
             <span class="bento__num bento__num--sm" data-count="700" data-suffix="+">700+</span>
             <span class="bento__sub">problems solved</span>
@@ -207,11 +275,56 @@
       </div>
     </section>
 
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 class="section-title reveal" data-split id="services-title">What I do as a <em class="serif grad-text">Flutter developer.</em></h2>
+          <p class="section-lead reveal">Flutter app development for Android and iOS, from architecture and state management to backend integration and store release.</p>
+        </header>
+
+        <div class="services">
+          <article class="card service reveal" data-tilt-card>
+            <span class="service__num" aria-hidden="true">01</span>
+            <div class="service__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
+            </div>
+            <h3>Cross-platform mobile apps</h3>
+            <p>Flutter apps for Android and iOS, from the first screen to the Google Play and App Store release.</p>
+          </article>
+          <article class="card service reveal" data-tilt-card>
+            <span class="service__num" aria-hidden="true">02</span>
+            <div class="service__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3.5" width="18" height="12" rx="2"/><path d="M9 20.5h6M12 15.5v5"/><path d="M7 8h6M7 11h4"/></svg>
+            </div>
+            <h3>POS &amp; hardware</h3>
+            <p>Point-of-sale software on Sunmi devices: split payments, discounts, order caching and receipt printing.</p>
+          </article>
+          <article class="card service reveal" data-tilt-card>
+            <span class="service__num" aria-hidden="true">03</span>
+            <div class="service__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/><path d="M4.5 11.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg>
+            </div>
+            <h3>Backend integration</h3>
+            <p>PocketBase, Firebase and REST APIs connected to clean, predictable app state.</p>
+          </article>
+          <article class="card service reveal" data-tilt-card>
+            <span class="service__num" aria-hidden="true">04</span>
+            <div class="service__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2.5 9 5-9 5-9-5 9-5Z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg>
+            </div>
+            <h3>Architecture &amp; state</h3>
+            <p>BLoC/Cubit, go_router and clean architecture so features stay easy to test and change.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ PROJECTS ============ -->
     <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="container">
         <header class="section-head">
-          <h2 class="section-title reveal" id="projects-title">Apps I've built <em class="serif grad-text">&amp; shipped.</em></h2>
+          <h2 class="section-title reveal" data-split id="projects-title">Apps I've built <em class="serif grad-text">&amp; shipped.</em></h2>
           <p class="section-lead reveal">Production Flutter apps I've built or worked on at InvalidCo.</p>
         </header>
 
@@ -382,15 +495,20 @@
       </div>
     </section>
 
+    <div class="mega" aria-hidden="true">
+      <div class="mega__row"><span>Flutter developer</span><b>✦</b><span>Dart</span><b>✦</b><span>Flutter developer</span><b>✦</b><span>Dart</span><b>✦</b></div>
+      <div class="mega__row mega__row--alt"><span>Android</span><b>✦</b><span>iOS</span><b>✦</b><span>Sunmi POS</span><b>✦</b><span>Android</span><b>✦</b><span>iOS</span><b>✦</b><span>Sunmi POS</span><b>✦</b></div>
+    </div>
+
     <!-- ============ SKILLS ============ -->
     <section class="section" id="skills" aria-labelledby="skills-title">
       <div class="container">
         <header class="section-head">
-          <h2 class="section-title reveal" id="skills-title">The toolkit behind <em class="serif grad-text">the apps.</em></h2>
+          <h2 class="section-title reveal" data-split id="skills-title">The toolkit behind <em class="serif grad-text">the apps.</em></h2>
         </header>
 
         <div class="skills">
-          <div class="card skill-group skill-group--main reveal">
+          <div data-tilt-card class="card skill-group skill-group--main reveal">
             <span class="skill-group__glyph" aria-hidden="true">◆</span>
             <h3 class="skill-group__title">Flutter &amp; mobile</h3>
             <ul class="tags">
@@ -402,7 +520,7 @@
               <li class="tag">Clean architecture</li>
             </ul>
           </div>
-          <div class="card skill-group reveal">
+          <div data-tilt-card class="card skill-group reveal">
             <span class="skill-group__glyph" aria-hidden="true">◎</span>
             <h3 class="skill-group__title">Backend &amp; data</h3>
             <ul class="tags">
@@ -413,7 +531,7 @@
               <li class="tag">SQL</li>
             </ul>
           </div>
-          <div class="card skill-group reveal">
+          <div data-tilt-card class="card skill-group reveal">
             <span class="skill-group__glyph" aria-hidden="true">✦</span>
             <h3 class="skill-group__title">Languages &amp; tools</h3>
             <ul class="tags">
@@ -439,9 +557,11 @@
     <section class="section" id="journey" aria-labelledby="journey-title">
       <div class="container">
         <header class="section-head">
-          <h2 class="section-title reveal" id="journey-title">Experience <em class="serif grad-text">&amp; education.</em></h2>
+          <h2 class="section-title reveal" data-split id="journey-title">Experience <em class="serif grad-text">&amp; education.</em></h2>
         </header>
 
+        <div class="timeline-wrap">
+          <div class="timeline-wrap__track" aria-hidden="true"><div class="timeline-wrap__fill" id="timeline-fill"></div></div>
         <ol class="timeline">
           <li class="card timeline__item reveal">
             <span class="timeline__date">Oct 2025 – Present</span>
@@ -465,6 +585,7 @@
             </div>
           </li>
         </ol>
+        </div>
       </div>
     </section>
 
@@ -473,7 +594,7 @@
       <div class="container">
         <div class="contact__card reveal">
           <div class="contact__glow" aria-hidden="true"></div>
-          <h2 class="contact__title" id="contact-title">Let's build something <em class="serif grad-text">together.</em></h2>
+          <h2 class="contact__title" data-split id="contact-title">Let's build something <em class="serif grad-text">together.</em></h2>
           <p class="section-lead">Have a Flutter project or a role in mind? My inbox is open.</p>
 
           <div class="contact__email">
@@ -507,6 +628,7 @@
   </main>
 
   <footer class="footer">
+    <div class="footer__mark" aria-hidden="true"><span data-chars>Shaad</span> <span class="serif" data-chars>Sajjad</span></div>
     <div class="container footer__inner">
       <p>© <span id="year">2026</span> Mohammad Shaad Sajjad</p>
       <a href="#top" class="footer__top">Back to top ↑</a>
