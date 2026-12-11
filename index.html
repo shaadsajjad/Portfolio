@@ -51,7 +51,7 @@
         "name": "Mohammad Shaad Sajjad — Flutter Developer in Dhaka, Bangladesh",
         "isPartOf": { "@id": "https://shaadsajjad.vercel.app/#website" },
         "mainEntity": { "@id": "https://shaadsajjad.vercel.app/#person" },
-        "dateModified": "2026-11-04"
+        "dateModified": "2026-12-11"
       },
       {
         "@type": "Person",
@@ -64,9 +64,8 @@
         "image": "https://shaadsajjad.vercel.app/og-image.png",
         "email": "mailto:sajjadshaad4@gmail.com",
         "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
-        "worksFor": { "@type": "Organization", "name": "InvalidCo" },
         "alumniOf": { "@type": "CollegeOrUniversity", "name": "International Islamic University Chittagong" },
-        "knowsAbout": ["Flutter", "Dart", "Mobile app development", "Android", "iOS", "BLoC", "Cubit", "Clean architecture", "go_router", "EasyLocalization", "PocketBase", "Firebase", "REST APIs", "MySQL", "Mixpanel", "Point of sale software"],
+        "knowsAbout": ["Flutter", "Dart", "Mobile app development", "Android", "iOS", "BLoC", "Cubit", "Clean architecture", "go_router", "EasyLocalization", "Riverpod", "PocketBase", "Firebase", "Firebase Cloud Messaging", "RevenueCat", "REST APIs", "MySQL", "Mixpanel", "Point of sale software"],
         "sameAs": ["https://github.com/shaadsajjad", "https://www.linkedin.com/in/mohammad-shaad-sajjad/"]
       }
     ]
@@ -228,12 +227,13 @@
           <article data-tilt-card class="card bento__intro reveal">
             <h2 class="section-title" data-split id="about-title">From competitive programming to apps people <em class="serif grad-text">use every day.</em></h2>
             <p>
-              I'm a Flutter developer with about a year of professional experience at
-              <strong>InvalidCo</strong>. I'm the sole developer of <strong>Shiftick</strong>, and part of the team on
-              three more production Flutter apps, handling features, UI, state management, APIs and bug fixing.
+              I'm a Flutter developer with 1+ year of professional experience building, releasing and maintaining Android and
+              iOS apps. At <strong>InvalidCo</strong> I was the main developer of <strong>Shiftick</strong> and worked on
+              three more production Flutter apps with the team lead and designers.
             </p>
             <p>
-              I like owning features end to end with BLoC/Cubit, clean architecture and PocketBase/REST backends.
+              I like owning features end to end: BLoC/Cubit and clean architecture, PocketBase, Firebase and REST backends,
+              authentication, push notifications and subscriptions.
               My problem-solving habit comes from 900+ solved problems across competitive programming platforms.
             </p>
           </article>
@@ -249,14 +249,14 @@
           </div>
 
           <div data-tilt-card class="card bento__work reveal">
-            <span class="bento__kicker">Currently</span>
+            <span class="bento__kicker">Most recently</span>
             <p class="bento__big">Jr. Software Engineer <span class="muted">at</span> InvalidCo</p>
-            <span class="bento__sub">Flutter · since Oct 2025</span>
+            <span class="bento__sub">Flutter · Oct 2025 – Nov 2026</span>
           </div>
 
           <a data-tilt-card class="card bento__solo reveal" href="#shiftick">
-            <span class="bento__kicker">Built solo</span>
-            <p class="bento__big">Shiftick, from architecture to Google Play release</p>
+            <span class="bento__kicker">Main developer</span>
+            <p class="bento__big">Shiftick, from sign-up to push notifications and store release</p>
             <span class="bento__arrow" aria-hidden="true"><svg width="20" height="20"><use href="#i-arrow"/></svg></span>
           </a>
 
@@ -298,7 +298,7 @@
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3.5" width="18" height="12" rx="2"/><path d="M9 20.5h6M12 15.5v5"/><path d="M7 8h6M7 11h4"/></svg>
             </div>
             <h3>POS &amp; hardware</h3>
-            <p>Point-of-sale software on Sunmi devices: split payments, discounts, order caching and receipt printing.</p>
+            <p>Point-of-sale software on Sunmi devices: split payments, discounts, receipt printing and a customer-facing display.</p>
           </article>
           <article class="card service reveal" data-tilt-card>
             <span class="service__num" aria-hidden="true">03</span>
@@ -306,7 +306,7 @@
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/><path d="M4.5 11.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg>
             </div>
             <h3>Backend integration</h3>
-            <p>PocketBase, Firebase and REST APIs connected to clean, predictable app state.</p>
+            <p>PocketBase, Firebase and REST APIs, with secure authentication, push notifications and RevenueCat subscriptions.</p>
           </article>
           <article class="card service reveal" data-tilt-card>
             <span class="service__num" aria-hidden="true">04</span>
@@ -325,7 +325,7 @@
       <div class="container">
         <header class="section-head">
           <h2 class="section-title reveal" data-split id="projects-title">Apps I've built <em class="serif grad-text">&amp; shipped.</em></h2>
-          <p class="section-lead reveal">Production Flutter apps I've built or worked on at InvalidCo.</p>
+          <p class="section-lead reveal">Production Flutter apps I built or worked on at InvalidCo.</p>
         </header>
 
         <div class="projects">
@@ -342,27 +342,32 @@
             </div>
             <div class="project__body">
               <div class="project__meta">
-                <span class="badge badge--solo">Built solo</span>
+                <span class="badge badge--solo">Main developer</span>
                 <span class="project__type">Attendance &amp; work-time</span>
               </div>
               <h3 class="project__title">Shiftick</h3>
               <p class="project__desc">
-                An employee attendance and work-time management app. I designed and built the whole thing:
-                architecture, UI, PocketBase backend structure and the Google Play release.
+                An employee attendance and work-time management app. I built most of it across mobile and web, kept the
+                live app running after launch, and built its website too.
               </p>
               <ul class="project__features">
-                <li>Multi-step shift-setup onboarding</li>
-                <li>Role-based employee management</li>
-                <li>Weekly roster with per-employee schedules</li>
-                <li>Day-off handling and automatic shift-time resolution</li>
+                <li>QR-code check-in and check-out, with email-verified sign-up</li>
+                <li>Multiple shifts and outlets, weekly rosters, day-off and leave requests</li>
+                <li>Push notifications with Firebase Cloud Messaging on Android and iOS</li>
+                <li>Role-based access control and RevenueCat subscriptions</li>
+                <li>Timing charts, punctuality and reliability pages, and PDF reports</li>
               </ul>
               <ul class="chips" aria-label="Tech stack">
-                <li>Flutter</li><li>PocketBase</li><li>go_router</li><li>EasyLocalization</li>
+                <li>Flutter</li><li>BLoC/Cubit</li><li>PocketBase</li><li>Firebase</li><li>RevenueCat</li>
               </ul>
               <div class="project__links">
                 <a class="store-link" href="https://play.google.com/store/apps/details?id=com.invalidco.officehour.office_hour&hl=en" target="_blank" rel="noopener noreferrer">
                   <svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg>
                   Google Play<span class="sr-only"> (opens in a new tab)</span>
+                </a>
+                <a class="store-link" href="https://shiftick.com/" target="_blank" rel="noopener noreferrer">
+                  <svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg>
+                  shiftick.com<span class="sr-only"> (opens in a new tab)</span>
                 </a>
               </div>
             </div>
@@ -397,13 +402,14 @@
                 A live Point-of-Sale app running on Sunmi devices, built with BLoC/Cubit and clean architecture.
               </p>
               <ul class="project__features">
-                <li>Split payments across multiple payment methods</li>
-                <li>Reactive discount engine that recalculates totals as items change</li>
-                <li>Order caching with background refresh</li>
-                <li>Receipt printing on Sunmi hardware</li>
+                <li>Login, menu with variations and add-ons, cart, checkout and orders over REST APIs</li>
+                <li>Split payments and a reactive item-wise and order discount engine</li>
+                <li>Customer, kitchen, ice-cream and Wi-Fi QR receipts on Sunmi printers</li>
+                <li>Customer-facing secondary display showing the live cart</li>
+                <li>Sales reports, stock management, and local cart and order caching</li>
               </ul>
               <ul class="chips" aria-label="Tech stack">
-                <li>Flutter</li><li>Dart</li><li>BLoC/Cubit</li><li>Clean architecture</li>
+                <li>Flutter</li><li>BLoC/Cubit</li><li>Clean architecture</li><li>REST API</li>
               </ul>
               <div class="project__links">
                 <span class="store-link store-link--muted">Client app · no public store link</span>
@@ -431,12 +437,13 @@
                 A screenshot mockup tool that puts app screenshots into realistic device frames for store listings.
               </p>
               <ul class="project__features">
-                <li>Device-frame selection</li>
-                <li>Background customization</li>
-                <li>Export flow for App Store and Play Store listings</li>
+                <li>New device frames and templates, including a hand-held one</li>
+                <li>Shadow, border-radius and color controls</li>
+                <li>Frame-only export without a background</li>
+                <li>RevenueCat subscriptions, and a smoother save flow</li>
               </ul>
               <ul class="chips" aria-label="Tech stack">
-                <li>Flutter</li><li>Dart</li>
+                <li>Flutter</li><li>Dart</li><li>RevenueCat</li>
               </ul>
               <div class="project__links">
                 <a class="store-link" href="https://play.google.com/store/apps/details?id=com.invalidco.appuly.appuly&hl=en" target="_blank" rel="noopener noreferrer">
@@ -471,9 +478,10 @@
                 A photo-filter app with vintage, black and white, and disposable-camera effects.
               </p>
               <ul class="project__features">
-                <li>Album-level filter previews</li>
-                <li>Image-level filter previews before applying an effect</li>
-                <li>Bug fixes and UI refinement across the filter screens</li>
+                <li>Filter editor slider and texture effects</li>
+                <li>Selected filter remembered across pages</li>
+                <li>Onboarding page</li>
+                <li>Photo permission fixes</li>
               </ul>
               <ul class="chips" aria-label="Tech stack">
                 <li>Flutter</li><li>Dart</li>
@@ -516,8 +524,13 @@
               <li class="tag tag--hot">Dart</li>
               <li class="tag">BLoC/Cubit</li>
               <li class="tag">go_router</li>
+              <li class="tag">Riverpod</li>
               <li class="tag">EasyLocalization</li>
               <li class="tag">Clean architecture</li>
+              <li class="tag">GetIt</li>
+              <li class="tag">Push notifications (FCM)</li>
+              <li class="tag">RevenueCat</li>
+              <li class="tag">Play Store &amp; App Store release</li>
             </ul>
           </div>
           <div data-tilt-card class="card skill-group reveal">
@@ -527,6 +540,8 @@
               <li class="tag tag--hot">PocketBase</li>
               <li class="tag">Firebase</li>
               <li class="tag">REST APIs</li>
+              <li class="tag">Authentication</li>
+              <li class="tag">Local caching</li>
               <li class="tag">MySQL</li>
               <li class="tag">SQL</li>
             </ul>
@@ -538,8 +553,13 @@
               <li class="tag">C</li>
               <li class="tag">C++</li>
               <li class="tag">JavaScript</li>
+              <li class="tag">TypeScript</li>
+              <li class="tag">Astro</li>
+              <li class="tag">Tailwind CSS</li>
               <li class="tag">Git/GitHub</li>
+              <li class="tag">GitHub Actions</li>
               <li class="tag">Mixpanel</li>
+              <li class="tag">Google Analytics</li>
             </ul>
           </div>
         </div>
@@ -564,24 +584,31 @@
           <div class="timeline-wrap__track" aria-hidden="true"><div class="timeline-wrap__fill" id="timeline-fill"></div></div>
         <ol class="timeline">
           <li class="card timeline__item reveal">
-            <span class="timeline__date">Oct 2025 – Present</span>
+            <span class="timeline__date">Oct 2025 – Nov 2026</span>
             <div>
-              <h3 class="timeline__title">Jr. Software Engineer (Flutter) · InvalidCo</h3>
-              <p>Sole developer of Shiftick, and part of the team on Epifin Coffee POS, Appuly and Ansal: features, UI, state management, APIs and bug fixing.</p>
+              <h3 class="timeline__title">Flutter Developer (Jr. Software Engineer) · InvalidCo</h3>
+              <p>Main developer of Shiftick, and developer on Epifin Coffee POS, Appuly and Ansal: features, UI, API integration, bug fixing and releases, with pull requests and code review on Git/GitHub.</p>
             </div>
           </li>
           <li class="card timeline__item reveal">
             <span class="timeline__date">2021 – 2024</span>
             <div>
               <h3 class="timeline__title">BSc in Computer Science &amp; Engineering</h3>
-              <p>International Islamic University Chittagong.</p>
+              <p>International Islamic University Chittagong. CGPA 3.39 / 4.00. Certification: Flutter for Native Android and iOS App Development (Udemy).</p>
             </div>
           </li>
           <li class="card timeline__item reveal">
             <span class="timeline__date">Ongoing</span>
             <div>
               <h3 class="timeline__title">Competitive programming</h3>
-              <p>900+ problems solved across platforms, including 700+ on Codeforces.</p>
+              <p>900+ problems solved, including 700+ on Codeforces (Pupil, 1215) and 90 on CodeChef (1521).</p>
+            </div>
+          </li>
+          <li class="card timeline__item reveal">
+            <span class="timeline__date">Awards</span>
+            <div>
+              <h3 class="timeline__title">Contests &amp; hackathons</h3>
+              <p>162nd, NCPC 2023 · 40th (Divisional), IUPC (CUET) 2022 · 2nd, AI Hackathon (Liberate Lab) · 1st, Idea Generation (IIUC) · 2nd, Hult Prize at IIUC.</p>
             </div>
           </li>
         </ol>
